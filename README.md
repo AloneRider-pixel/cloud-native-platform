@@ -6,6 +6,8 @@
 
 Cloud-native reference platform covering AWS infrastructure, Kubernetes workloads, Terraform, Helm, CI/CD, observability, and SRE operating controls.
 
+> Scope: AI-assisted reference build for learning. The Terraform/Kubernetes code is real and reviewable, but it is not a production deployment and not independent hands-on experience; the author can discuss the design choices at a conceptual level.
+
 ## What it demonstrates
 
 - Modular infrastructure for VPC, EKS, RDS, Redis, and monitoring.
