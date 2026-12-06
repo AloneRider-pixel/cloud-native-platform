@@ -6,7 +6,7 @@
 
 Cloud-native reference platform covering AWS infrastructure, Kubernetes workloads, Terraform, Helm, CI/CD, observability, and SRE operating controls.
 
-> Scope: AI-assisted reference build for learning. The Terraform/Kubernetes code is real and reviewable, but it is not a production deployment and not independent hands-on experience; the author can discuss the design choices at a conceptual level.
+> Scope: AI-assisted reference build. Terraform, Kubernetes, Helm and Docker are used in this project and the code is real and reviewable; the author claims project-level use, not production or professional experience.
 
 ## What it demonstrates
 
