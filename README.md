@@ -1,10 +1,10 @@
-# Cloud-Native DevOps / SRE Platform
+# Cloud-Native DevOps / SRE Reference Scaffold
 
 [![CI](https://github.com/AloneRider-pixel/cloud-native-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/AloneRider-pixel/cloud-native-platform/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/AloneRider-pixel/cloud-native-platform/actions/workflows/codeql.yml/badge.svg)](https://github.com/AloneRider-pixel/cloud-native-platform/actions/workflows/codeql.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Cloud-native reference platform covering AWS infrastructure, Kubernetes workloads, Terraform, Helm, CI/CD, observability, and SRE operating controls.
+A validated scaffold for cloud-native work: Terraform modules for VPC, EKS, RDS, Redis and monitoring, Kubernetes manifests, Helm packaging, CI/CD workflows and observability configuration. Every file here is linted or validated in CI. Nothing in it has been applied to a live AWS account or cluster, and the repository does not claim otherwise.
 
 > Scope: AI-assisted reference build. Terraform, Kubernetes, Helm and Docker are used in this project and the code is real and reviewable; the author claims project-level use, not production or professional experience.
 
